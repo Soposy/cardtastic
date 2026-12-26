@@ -1,20 +1,10 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Privacy Policy – Cardtastic</title>
-    <meta
-      name="description"
-      content="Privacy Policy for Cardtastic – the vocabulary learning app with AI-powered flashcards and spaced repetition."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <style>
+<html lang="en" data-lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Datenschutz / Privacy – Cardtastic</title>
+<style>
       :root {
         --primary: #4a7c6f;
         --primary-light: #5e9e8f;
@@ -53,7 +43,7 @@
 
       body {
         font-family:
-          "Inter",
+          
           -apple-system,
           BlinkMacSystemFont,
           sans-serif;
@@ -235,7 +225,7 @@
         margin-bottom: 16px;
       }
 
-      . {
+      .card-icon {
         width: 38px;
         height: 38px;
         min-width: 38px;
@@ -441,285 +431,118 @@
           padding: 56px 20px 36px;
         }
       }
-    </style>
-  </head>
-  <body>
-    <header>
-      <div class="header-inner">
-        <a href="#" class="logo">
-          <span class="logo-name">Cardtastic</span>
-        </a>
-        <button
-          class="theme-toggle"
-          id="themeBtn"
-          onclick="toggleTheme()"
-          aria-label="Toggle theme"
-        >
-          <span id="themeIcon">☀️</span>
-          <span id="themeLabel">Light</span>
-        </button>
-      </div>
-    </header>
-
-    <section class="hero">
-      <div class="hero-badge">📄 Legal</div>
-      <h1>Privacy <span>Policy</span></h1>
-      <p class="hero-date">Last updated: August 11, 2026</p>
-    </section>
-
-    <main>
-      <!-- Intro card -->
-      <div class="card">
-        <div class="card-header">
-          <h2>Introduction</h2>
-        </div>
-        <p>
-          Welcome to <strong>Cardtastic</strong>, a vocabulary learning app
-          developed by Maximilian Pilartz. This Privacy Policy explains how we
-          handle your data.
-        </p>
-        <div class="highlight">
-          <strong>Privacy-first by design:</strong> Cardtastic stores all your
-          data locally on your device. We have no servers, no user accounts, and
-          no tracking. The vast majority of your data never leaves your device.
-        </div>
-      </div>
-
-      <!-- Local data -->
-      <div class="card">
-        <div class="card-header">
-          <h2>Data Stored on Your Device</h2>
-        </div>
-        <p>
-          All of the following data is created by you and stored
-          <strong>exclusively on your device</strong> in a local database:
-        </p>
-        <ul>
-          <li>Vocabulary cards (words, translations, example sentences)</li>
-          <li>Flashcard decks and their language settings</li>
-          <li>
-            Learning progress and statistics (phases, streaks, review dates)
-          </li>
-          <li>Custom chat scenarios and AI conversation history</li>
-          <li>App preferences (language, theme, notification settings)</li>
-        </ul>
-        <div class="highlight">
-          <strong>We have no access to this data.</strong> It is never
-          transmitted to our servers.
-        </div>
-      </div>
-
-      <!-- Cloud sync -->
-      <div class="card">
-        <div class="card-header">
-          <h2>Optional Cloud Sync</h2>
-        </div>
-        <p>
-          If you choose to enable cloud backup, your local database file can be
-          synced to a third-party provider of your choice:
-        </p>
-        <ul>
-          <li>
-            <strong>Google Drive</strong> –
-            <a
-              href="https://policies.google.com/privacy"
-              target="_blank"
-              rel="noopener"
-              >Google Privacy Policy</a
-            >
-          </li>
-          <li>
-            <strong>Microsoft OneDrive</strong> –
-            <a
-              href="https://privacy.microsoft.com"
-              target="_blank"
-              rel="noopener"
-              >Microsoft Privacy Policy</a
-            >
-          </li>
-          <li>
-            <strong>Apple iCloud</strong> –
-            <a
-              href="https://www.apple.com/legal/privacy/"
-              target="_blank"
-              rel="noopener"
-              >Apple Privacy Policy</a
-            >
-          </li>
-          <li><strong>WebDAV</strong> – your own server</li>
-        </ul>
-        <p>
-          We do not act as an intermediary and have no access to your synced
-          data. Authentication tokens for cloud services are stored securely in
-          the iOS Keychain on your device and are never shared with us.
-        </p>
-      </div>
-
-      <!-- Permissions -->
-      <div class="card">
-        <div class="card-header">
-          <h2>Device Permissions</h2>
-        </div>
-        <p>The app may request the following permissions. All are optional.</p>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Permission</th>
-                <th>Purpose</th>
-                <th>Optional?</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Microphone</td>
-                <td>Voice input for AI conversation mode</td>
-                <td><span class="badge-yes">Yes</span></td>
-              </tr>
-              <tr>
-                <td>Speech Recognition</td>
-                <td>Transcribing spoken answers in chat</td>
-                <td><span class="badge-yes">Yes</span></td>
-              </tr>
-              <tr>
-                <td>Camera</td>
-                <td>Scanning text from books via OCR</td>
-                <td><span class="badge-yes">Yes</span></td>
-              </tr>
-              <tr>
-                <td>Photo Library</td>
-                <td>Importing images for text recognition</td>
-                <td><span class="badge-yes">Yes</span></td>
-              </tr>
-              <tr>
-                <td>Notifications</td>
-                <td>Learning reminders and streak alerts</td>
-                <td><span class="badge-yes">Yes</span></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p style="margin-top: 12px; font-size: 14px; color: var(--text-muted)">
-          You can revoke any permission at any time in iOS Settings. Denying a
-          permission only disables that specific feature.
-        </p>
-      </div>
-
-      <!-- AI -->
-      <div class="card">
-        <div class="card-header">
-          <h2>On-Device AI</h2>
-        </div>
-        <p>
-          Cardtastic offers an optional AI feature powered by an open-source
-          language model (Gemma 2B) that runs
-          <strong>entirely on your device</strong>.
-        </p>
-        <ul>
-          <li>No data is sent to external AI services or the cloud.</li>
-          <li>
-            All translations, suggestions, and AI conversations are processed
-            locally.
-          </li>
-          <li>
-            The AI model (~1.2 GB) is downloaded directly to your device and
-            stored locally.
-          </li>
-        </ul>
-      </div>
-
-      <!-- No tracking -->
-      <div class="card">
-        <div class="card-header">
-          <h2>What We Do NOT Collect</h2>
-        </div>
-        <ul>
-          <li>Personal identification information (name, email, address)</li>
-          <li>Device identifiers or advertising IDs (IDFA)</li>
-          <li>Usage analytics, session data, or crash reports</li>
-          <li>Location data</li>
-          <li>Any data through third-party analytics or tracking SDKs</li>
-        </ul>
-      </div>
-
-      <!-- Deletion -->
-      <div class="card">
-        <div class="card-header">
-          <h2>Data Deletion</h2>
-        </div>
-        <p>
-          You are in full control of your data. You can delete it at any time
-          by:
-        </p>
-        <ul>
-          <li>Removing individual cards or decks within the app</li>
-          <li>Using "Delete All Data" in the app's settings</li>
-          <li>Uninstalling the app (removes all local data immediately)</li>
-        </ul>
-        <p>
-          If you used cloud sync, please also delete the backup file directly
-          from your cloud storage provider.
-        </p>
-      </div>
-
-      <!-- Children -->
-      <div class="card">
-        <div class="card-header">
-          <h2>Children's Privacy</h2>
-        </div>
-        <p>
-          Cardtastic does not knowingly collect personal information from
-          children under 13. The app does not require account creation or
-          submission of any personal data. If you are a parent or guardian with
-          concerns, please contact us.
-        </p>
-      </div>
-    </main>
-
-    <footer>
-      <div class="footer-inner">
-        <p>
-          © <span id="footer-year"></span> Maximilian Pilartz. All rights
-          reserved.
-        </p>
-        <p>Cardtastic · Bundle ID: com.soposy.cardtastic</p>
-      </div>
-    </footer>
-
-    <script>
-      function toggleTheme() {
-        const html = document.documentElement;
-        const isDark = html.getAttribute("data-theme") === "dark";
-        html.setAttribute("data-theme", isDark ? "light" : "dark");
-        document.getElementById("themeIcon").textContent = isDark ? "🌙" : "☀️";
-        document.getElementById("themeLabel").textContent = isDark
-          ? "Dark"
-          : "Light";
-        localStorage.setItem("ct-theme", isDark ? "light" : "dark");
-      }
-
-      document.getElementById("footer-year").textContent =
-        new Date().getFullYear();
-
-      // Restore saved theme
-      const saved = localStorage.getItem("ct-theme");
-      if (saved) {
-        document.documentElement.setAttribute("data-theme", saved);
-        if (saved === "light") {
-          document.getElementById("themeIcon").textContent = "🌙";
-          document.getElementById("themeLabel").textContent = "Dark";
-        }
-      }
-
-      // Auto detect system theme on first visit
-      if (
-        !saved &&
-        window.matchMedia("(prefers-color-scheme: light)").matches
-      ) {
-        document.documentElement.setAttribute("data-theme", "light");
-        document.getElementById("themeIcon").textContent = "🌙";
-        document.getElementById("themeLabel").textContent = "Dark";
-      }
-    </script>
-  </body>
+    
+      [data-lang="de"] [lang="en"], [data-lang="en"] [lang="de"] { display: none; }
+      .buttons { display: flex; gap: 8px; }
+      td, th { overflow-wrap: break-word; hyphens: auto; }
+      th:first-child, td:first-child { width: 36%; }
+      @media (max-width: 600px) { table { table-layout: fixed; } tbody td, thead th { padding: 8px 10px; font-size: 13px; } }
+</style>
+</head>
+<body>
+<header><div class="header-inner"><span class="logo"><span class="logo-name">Cardtastic</span></span><div class="buttons"><button class="theme-toggle" id="lang">Deutsch</button><button class="theme-toggle" id="theme" aria-label="Theme">☀️</button></div></div></header>
+<section class="hero">
+<div lang="de"><div class="hero-badge">Rechtliches</div><h1>Datenschutz<span>erklärung</span></h1><p class="hero-date">Stand: 26. Dezember 2026</p></div>
+<div lang="en"><div class="hero-badge">Legal</div><h1>Privacy <span>Policy</span></h1><p class="hero-date">Last updated: December 26, 2026</p></div>
+</section>
+<main>
+<div lang="de">
+<div class="card"><div class="card-header"><h2>Einleitung</h2></div>
+<p><strong>Cardtastic</strong> ist eine App zum Vokabellernen von Maximilian Pilartz. Diese Erklärung beschreibt, wie die App mit deinen Daten umgeht.</p><div class="highlight"><strong>Kurz gesagt:</strong> Deine Karten und Lernstände liegen auf deinem Gerät. Wir haben keinen eigenen Server, keine Nutzerkonten und kein Tracking. Einige Funktionen laden Daten von anderen Anbietern oder nutzen deren Dienste. Sie stehen unten.</div>
+</div>
+<div class="card"><div class="card-header"><h2>Daten auf deinem Gerät</h2></div>
+<p>Diese Daten speichert die App in einer lokalen Datenbank:</p><ul><li>Vokabeln, Übersetzungen, Beispielsätze und Karteikästen</li><li>Lernfortschritt, Serien, Punkte und Statistik</li><li>Eigene Szenarien und Gespräche mit der KI</li><li>Einstellungen wie Sprache, Design und Erinnerungen</li><li>Regeln und Zeiten des Fokus-Blockers</li></ul><div class="highlight"><strong>Wir haben keinen Zugriff auf diese Daten.</strong></div>
+</div>
+<div class="card"><div class="card-header"><h2>Cloud-Sync (freiwillig)</h2></div>
+<p>Schaltest du den Sync ein, wird deine Datenbank bei dem Anbieter gespeichert, den du auswählst:</p><ul><li>Google Drive (<a href="https://policies.google.com/privacy">Google</a>)</li><li>OneDrive (<a href="https://privacy.microsoft.com">Microsoft</a>)</li><li>iCloud, nur iPhone und iPad (<a href="https://www.apple.com/legal/privacy/">Apple</a>)</li><li>WebDAV: dein eigener Server</li></ul><p>Die Übertragung läuft direkt zwischen deinem Gerät und dem Anbieter. Anmelde-Tokens liegen im geschützten Speicher des Betriebssystems.</p>
+</div>
+<div class="card"><div class="card-header"><h2>KI auf dem Gerät</h2></div>
+<p>Die KI-Funktionen sind freiwillig. Vorschläge, Beispielsätze und Gespräche berechnet dein Gerät selbst, mit der KI des Systems (Apple Intelligence oder Gemini Nano) oder mit dem Modell Gemma 2, das du herunterladen kannst. Deine Eingaben gehen dafür an keinen KI-Dienst im Internet.</p>
+</div>
+<div class="card"><div class="card-header"><h2>Verbindungen zu anderen Anbietern</h2></div>
+<div class="table-wrap"><table><thead><tr><th>Wann</th><th>Was passiert</th></tr></thead><tbody><tr><td>KI-Modell Gemma 2 laden</td><td>Download von <a href="https://huggingface.co/privacy">Hugging Face</a>, nur wenn du ihn startest</td></tr><tr><td>Fertige Kurse ansehen oder laden</td><td>Abruf von <a href="https://about.gitlab.com/privacy/">GitLab</a></td></tr><tr><td>Übersetzung und Texterkennung</td><td>Google ML Kit rechnet auf deinem Gerät und lädt Sprachmodelle von <a href="https://policies.google.com/privacy">Google</a>. Texte und Bilder werden nicht übertragen. ML Kit sendet Google aber <a href="https://developers.google.com/ml-kit/android-data-disclosure">technische Diagnosedaten</a>, zum Beispiel Gerätemodell, App-Version, eine Kennung der Installation, Leistungswerte und eingestellte Sprachen</td></tr><tr><td>Spracheingabe</td><td>Die Spracherkennung deines Systems wandelt Sprache in Text um. Je nach Gerät und Einstellung kann die Aufnahme dafür an <a href="https://www.apple.com/legal/privacy/">Apple</a> oder <a href="https://policies.google.com/privacy">Google</a> gehen</td></tr><tr><td>Cloud-Sync</td><td>Siehe oben, nur wenn du ihn einschaltest</td></tr><tr><td>Links öffnen</td><td>Aufruf der jeweiligen Webseite</td></tr></tbody></table></div><p style="margin-top:12px">Der jeweilige Anbieter sieht dabei technisch bedingt deine IP-Adresse. Die Server können außerhalb der EU stehen, zum Beispiel in den USA.</p>
+</div>
+<div class="card"><div class="card-header"><h2>Fokus-Blocker (freiwillig)</h2></div>
+<p>Du kannst ablenkende Apps sperren und dir Zeit durch Lernen verdienen. Unter Android liest Cardtastic dafür, welche App gerade offen ist und wie lange, und zeigt dir die Liste deiner installierten Apps zur Auswahl. Auf dem iPhone übernimmt das Apples Bildschirmzeit, und Cardtastic erfährt die Namen der Apps nicht. Alles bleibt auf deinem Gerät.</p>
+</div>
+<div class="card"><div class="card-header"><h2>Berechtigungen</h2></div>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Wofür</th></tr></thead><tbody><tr><td>Mikrofon und Spracherkennung</td><td>Antworten sprechen, Vokabeln diktieren, Gespräche</td></tr><tr><td>Kamera</td><td>Text aus Büchern scannen</td></tr><tr><td>Fotos und Dateien</td><td>Bilder für die Texterkennung und Sicherungen importieren</td></tr><tr><td>Benachrichtigungen</td><td>Lernerinnerungen und Hinweise zu deiner Serie</td></tr><tr><td>Nutzungsdatenzugriff und Einblenden über anderen Apps (Android), Bildschirmzeit (iOS)</td><td>Fokus-Blocker</td></tr></tbody></table></div><p style="margin-top:12px">Alle Berechtigungen sind freiwillig. Du kannst sie in den Einstellungen deines Geräts jederzeit entziehen. Dann fehlt nur die jeweilige Funktion.</p>
+</div>
+<div class="card"><div class="card-header"><h2>Was wir nicht erheben</h2></div>
+<ul><li>Name, Mailadresse oder Anschrift</li><li>Werbe-IDs</li><li>Nutzungsstatistiken oder Absturzberichte</li><li>Standortdaten</li></ul><p>Die App enthält derzeit keine Werbung.</p>
+</div>
+<div class="card"><div class="card-header"><h2>Daten löschen</h2></div>
+<ul><li>Einzelne Karten oder Karteikästen in der App löschen</li><li>App deinstallieren: entfernt die lokale Datenbank</li><li>Beim Cloud-Sync: die Datei zusätzlich bei deinem Anbieter löschen</li></ul>
+</div>
+<div class="card"><div class="card-header"><h2>Kinder</h2></div>
+<p>Wir erheben wissentlich keine Daten von Kindern. Die App braucht kein Konto.</p>
+</div>
+<div class="card"><div class="card-header"><h2>Verantwortlicher und deine Rechte</h2></div>
+<p>Verantwortlich ist Maximilian Pilartz, erreichbar unter <a href="mailto:apps.soposy@gmail.com">apps.soposy@gmail.com</a>.</p>
+<p>Soweit personenbezogene Daten verarbeitet werden, geschieht das, damit die von dir genutzten Funktionen arbeiten (Art. 6 Abs. 1 lit. b DSGVO), mit deiner Einwilligung bei Freigaben (lit. a) oder aus berechtigtem Interesse, etwa um deine Anfrage zu beantworten (lit. f). Eine Einwilligung kannst du jederzeit widerrufen.</p>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch und kannst dich bei einer Datenschutzbehörde beschweren. Daten, die nur auf deinem Gerät liegen, können wir nicht einsehen. Du verwaltest und löschst sie dort selbst.</p>
+</div>
+<div class="card"><div class="card-header"><h2>Diese Webseite</h2></div>
+<p>Diese Seite liegt bei GitHub Pages. Beim Aufruf verarbeitet GitHub technisch bedingt deine IP-Adresse, siehe <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>. Die Seite setzt keine Cookies. Deine Wahl von Sprache und Farben speichert nur dein Browser.</p>
+</div>
+</div>
+<div lang="en">
+<div class="card"><div class="card-header"><h2>Introduction</h2></div>
+<p><strong>Cardtastic</strong> is a vocabulary learning app by Maximilian Pilartz. This policy explains how the app handles your data.</p><div class="highlight"><strong>In short:</strong> Your cards and progress are on your device. We have no server of our own, no user accounts and no tracking. Some functions load data from other providers or use their services. They are listed below.</div>
+</div>
+<div class="card"><div class="card-header"><h2>Data stored on your device</h2></div>
+<p>The app stores this data in a local database:</p><ul><li>Vocabulary, translations, example sentences and decks</li><li>Learning progress, streaks, points and statistics</li><li>Your own scenarios and conversations with the AI</li><li>Settings such as language, theme and reminders</li><li>Rules and times of the focus blocker</li></ul><div class="highlight"><strong>We have no access to this data.</strong></div>
+</div>
+<div class="card"><div class="card-header"><h2>Cloud sync (optional)</h2></div>
+<p>If you turn on sync, your database is stored with the provider you choose:</p><ul><li>Google Drive (<a href="https://policies.google.com/privacy">Google</a>)</li><li>OneDrive (<a href="https://privacy.microsoft.com">Microsoft</a>)</li><li>iCloud, iPhone and iPad only (<a href="https://www.apple.com/legal/privacy/">Apple</a>)</li><li>WebDAV: your own server</li></ul><p>Data travels directly between your device and the provider. Sign-in tokens are kept in the operating system’s protected storage.</p>
+</div>
+<div class="card"><div class="card-header"><h2>On-device AI</h2></div>
+<p>The AI functions are optional. Your device calculates suggestions, example sentences and conversations itself, with the system’s AI (Apple Intelligence or Gemini Nano) or with the Gemma 2 model, which you can download. Your input is not sent to any AI service on the internet for this.</p>
+</div>
+<div class="card"><div class="card-header"><h2>Connections to other providers</h2></div>
+<div class="table-wrap"><table><thead><tr><th>When</th><th>What happens</th></tr></thead><tbody><tr><td>Downloading the Gemma 2 AI model</td><td>Download from <a href="https://huggingface.co/privacy">Hugging Face</a>, only when you start it</td></tr><tr><td>Viewing or loading ready-made courses</td><td>Request to <a href="https://about.gitlab.com/privacy/">GitLab</a></td></tr><tr><td>Translation and text recognition</td><td>Google ML Kit works on your device and downloads language models from <a href="https://policies.google.com/privacy">Google</a>. Texts and images are not sent. ML Kit does send Google <a href="https://developers.google.com/ml-kit/android-data-disclosure">technical diagnostic data</a>, such as device model, app version, an identifier of the installation, performance values and configured languages</td></tr><tr><td>Voice input</td><td>Your system’s speech recognition turns speech into text. Depending on device and settings, the recording may be sent to <a href="https://www.apple.com/legal/privacy/">Apple</a> or <a href="https://policies.google.com/privacy">Google</a> for this</td></tr><tr><td>Cloud sync</td><td>See above, only if you turn it on</td></tr><tr><td>Opening links</td><td>A visit to the website in question</td></tr></tbody></table></div><p style="margin-top:12px">For technical reasons the provider in question sees your IP address. Servers may be outside the EU, for example in the USA.</p>
+</div>
+<div class="card"><div class="card-header"><h2>Focus blocker (optional)</h2></div>
+<p>You can block distracting apps and earn time by learning. On Android, Cardtastic reads which app is open and for how long, and shows your installed apps so that you can choose. On iPhone, Apple’s Screen Time does this, and Cardtastic does not learn the names of the apps. Everything stays on your device.</p>
+</div>
+<div class="card"><div class="card-header"><h2>Permissions</h2></div>
+<div class="table-wrap"><table><thead><tr><th>Permission</th><th>Purpose</th></tr></thead><tbody><tr><td>Microphone and speech recognition</td><td>Speaking answers, dictating vocabulary, conversations</td></tr><tr><td>Camera</td><td>Scanning text from books</td></tr><tr><td>Photos and files</td><td>Importing images for text recognition and backups</td></tr><tr><td>Notifications</td><td>Learning reminders and streak alerts</td></tr><tr><td>Usage access and display over other apps (Android), Screen Time (iOS)</td><td>Focus blocker</td></tr></tbody></table></div><p style="margin-top:12px">All permissions are optional. You can withdraw them in your device settings at any time. Only the function in question then stops working.</p>
+</div>
+<div class="card"><div class="card-header"><h2>What we do not collect</h2></div>
+<ul><li>Name, mail address or postal address</li><li>Advertising IDs</li><li>Usage analytics or crash reports</li><li>Location data</li></ul><p>The app currently contains no ads.</p>
+</div>
+<div class="card"><div class="card-header"><h2>Data deletion</h2></div>
+<ul><li>Delete single cards or decks in the app</li><li>Uninstall the app: removes the local database</li><li>With cloud sync: also delete the file at your provider</li></ul>
+</div>
+<div class="card"><div class="card-header"><h2>Children</h2></div>
+<p>We do not knowingly collect data from children. The app needs no account.</p>
+</div>
+<div class="card"><div class="card-header"><h2>Controller and your rights</h2></div>
+<p>The controller is Maximilian Pilartz, reachable at <a href="mailto:apps.soposy@gmail.com">apps.soposy@gmail.com</a>.</p>
+<p>Where personal data is processed, this happens so that the functions you use can work (Art. 6(1)(b) GDPR), with your consent for permissions (a), or based on legitimate interests, for example to answer your request (f). You can withdraw consent at any time.</p>
+<p>You have the right to access, rectification, erasure, restriction, data portability and objection, and you can complain to a data protection authority. We cannot see data that is only on your device. You manage and delete it there yourself.</p>
+</div>
+<div class="card"><div class="card-header"><h2>This website</h2></div>
+<p>This page is hosted on GitHub Pages. When you open it, GitHub processes your IP address for technical reasons, see <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>. The page sets no cookies. Only your browser stores your choice of language and colors.</p>
+</div>
+</div>
+</main>
+<footer><div class="footer-inner"><p>© 2026 Maximilian Pilartz</p><p>Cardtastic · Bundle ID: com.soposy.cardtastic</p></div></footer>
+<script>
+const root = document.documentElement;
+const read = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
+const byId = (id) => document.getElementById(id);
+const apply = (key, value) => {
+  root.dataset[key] = value;
+  try { localStorage.setItem("ct-" + key, value); } catch {}
+  root.lang = root.dataset.lang;
+  byId("theme").textContent = root.dataset.theme === "dark" ? "☀️" : "🌙";
+  byId("lang").textContent = root.dataset.lang === "de" ? "English" : "Deutsch";
+};
+apply("theme", read("ct-theme") || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
+apply("lang", read("ct-lang") || (navigator.language.startsWith("de") ? "de" : "en"));
+byId("theme").onclick = () => apply("theme", root.dataset.theme === "dark" ? "light" : "dark");
+byId("lang").onclick = () => apply("lang", root.dataset.lang === "de" ? "en" : "de");
+</script>
+</body>
 </html>
